@@ -1,0 +1,24 @@
+== system info ==
+Linux DESKTOP-8B0IQUT 6.6.114.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025 x86_64 GNU/Linux
+
+== listening ports ==
+Netid State  Recv-Q Send-Q  Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0      10.255.255.254:53        0.0.0.0:*          
+udp   UNCONN 0      0           127.0.0.1:323       0.0.0.0:*          
+udp   UNCONN 0      0               [::1]:323          [::]:*          
+tcp   LISTEN 0      1000   10.255.255.254:53        0.0.0.0:*          
+tcp   LISTEN 0      128           0.0.0.0:22        0.0.0.0:*          
+tcp   LISTEN 0      128              [::]:22           [::]:*          
+
+== processes with nc/socat/bash -i ==
+root           7  0.0  0.0   3172  2044 hvc0     Sl+  11:31   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+
+== users with shells ==
+root:x:0:0:root:/root:/bin/bash
+Adi:x:1000:1000::/home/Adi:/bin/bash
+
+== shadow permissions ==
+-rw-r----- 1 root shadow 670 May 21  2026 /etc/shadow
+
+== egress test ==
+EGRESS OK

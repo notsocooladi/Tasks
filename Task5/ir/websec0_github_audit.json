@@ -1,0 +1,27 @@
+﻿{
+    "tls":  {
+                "vulnerabilities":  "POODLE, DROWN, BEAST, Sweet32, RC4, Heartbleed, Lucky13: Not vulnerable",
+                "score":  94,
+                "grade":  "A",
+                "protocols":  "TLS 1.3 + 1.2 offered; TLS 1.1/1.0/SSLv3/SSLv2 disabled"
+            },
+    "headers":  {
+                    "grade":  "A",
+                    "referrer_policy":  "strict-origin-when-cross-origin",
+                    "x_frame_options":  "deny",
+                    "hsts":  "max-age=31536000; includeSubdomains; preload",
+                    "permissions_policy":  "missing",
+                    "score":  85,
+                    "x_content_type_options":  "nosniff",
+                    "csp":  "present"
+                },
+    "resolved_ip":  "140.82.121.4",
+    "security_txt":  "present, RFC9116, expires 2027",
+    "host":  "github.com",
+    "scanned_at":  "2026-12-20T11:34:56Z",
+    "cookies":  "_gh_sess, _octo, logged_in: Secure, HttpOnly, SameSite=Lax",
+    "email":  {
+                  "dmarc":  "p=quarantine; sp=reject",
+                  "spf":  "~all softfail"
+              }
+}
